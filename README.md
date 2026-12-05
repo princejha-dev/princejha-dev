@@ -1,79 +1,91 @@
- <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=180&section=header&text=Prince%20Jha&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=AI%2FML%20Developer%20%7C%20GenAI%20%7C%20AI%20Agents&descAlignY=60&descSize=17" width="100%" alt="Prince Jha profile banner" />
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=180&section=header&text=Prince%20Jha&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Applied%20AI%20Engineer%20%7C%20Agentic%20RAG%20%7C%20Voice%20AI&descAlignY=60&descSize=17" width="100%" alt="Prince Jha profile banner" />
 </p>
 
 <div align="center">
 
-### AI/ML Developer · Generative AI · AI Agent Engineering
+### Applied AI Engineer · Agentic RAG · Voice AI · Document AI
 
-*Building intelligent applications with Machine Learning, LLMs, RAG and Agentic Systems.*
+*Building production AI agents: evals, context stores, hybrid retrieval and real-time voice.*
+
+<a href="https://linkedin.com/in/princejha-dev"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://huggingface.co/princejha-dev"><img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face" /></a>
+<a href="mailto:jhaprince0407@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+
+<br/>
 
 <a href="https://github.com/princejha-dev">
   <img src="https://img.shields.io/github/followers/princejha-dev?style=flat-square&label=Followers&labelColor=1b2733&color=667eea" alt="GitHub followers" />
 </a>
 <a href="https://github.com/princejha-dev?tab=repositories">
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fprincejha--dev&query=%24.public_repos&label=Repositories&style=flat-square&labelColor=1b2733&color=764ba2" alt="Public repositories" />
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fprincejha-dev&query=%24.public_repos&label=Repositories&style=flat-square&labelColor=1b2733&color=764ba2" alt="Public repositories" />
 </a>
 <a href="https://github.com/princejha-dev">
   <img src="https://img.shields.io/github/stars/princejha-dev?style=flat-square&label=Stars&labelColor=1b2733&color=4d7ea8" alt="GitHub stars" />
 </a>
 
-<br/>
-
-<a href="https://github.com/princejha-dev?tab=repositories">
-  <img src="https://skillicons.dev/icons?i=python,js,react,fastapi,flask,tensorflow,pytorch,sklearn,pandas,numpy,mysql,postgres,docker,git,github" width="100%" alt="Technology stack" />
-</a>
-
 </div>
 
-## 🛠️ What I'm Building
+## 👋 About
+
+Final-year B.Sc. IT student (May 2027) building and shipping agentic AI systems. I work on LLM evaluation, retrieval (hybrid search, re-ranking), context engineering and real-time voice pipelines, and I like digging into real failure examples to find and fix what the model got wrong.
+
+## 🛠️ What I've Built
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/princejha-dev/MedAssist-AI">
-  <img src="https://img.shields.io/badge/MedAssist--AI-667eea?style=for-the-badge&logo=github&logoColor=white" alt="MedAssist AI" />
+<a href="https://github.com/princejha-dev/Voice-Desk">
+  <img src="https://img.shields.io/badge/VoiceDesk-667eea?style=for-the-badge&logo=github&logoColor=white" alt="VoiceDesk" />
 </a>
 
-**AI-Powered Medical Assistant**
+**Multi-Tenant Voice AI SaaS Platform**
 
-An intelligent medical document assistant that uses Retrieval-Augmented Generation to answer user questions based on relevant medical knowledge.
+Voice agents for businesses, built on LiveKit with a 3-layer architecture (control, runtime and data planes).
 
-- Document ingestion and processing
-- Semantic search and retrieval
-- Context-aware AI responses
+- STT, LLM and TTS pipelines with tool calling (booking, tickets, callbacks, knowledge search, custom webhooks)
+- Async RAG ingestion into pgvector with per-agent similarity thresholds
+- Eval framework: LLM-as-judge plus deterministic scorers over versioned agent snapshots
 
-<a href="https://github.com/princejha-dev/MedAssist-AI/stargazers">
-  <img src="https://img.shields.io/github/stars/princejha-dev/MedAssist-AI?style=flat-square&label=Stars&labelColor=1b2733&color=667eea" alt="Stars" />
-</a>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/RAG-764ba2?style=flat-square" alt="RAG" />
+[Live Demo](https://voice-desk-bay-pi.vercel.app/) · [Source](https://github.com/princejha-dev/Voice-Desk)
+
+<img src="https://img.shields.io/badge/LiveKit-000000?style=flat-square" alt="LiveKit" />
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+<img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/princejha-dev/vectorless-bot">
-  <img src="https://img.shields.io/badge/Vectorless--Bot-667eea?style=for-the-badge&logo=github&logoColor=white" alt="Vectorless Bot" />
+<a href="https://github.com/princejha-dev/Nexora-v1">
+  <img src="https://img.shields.io/badge/Nexora-764ba2?style=for-the-badge&logo=github&logoColor=white" alt="Nexora" />
 </a>
 
-**Academic Regulations AI Assistant**
+**Multi-Agent Document Intelligence Platform**
 
-An AI-powered Telegram bot that answers academic regulation queries using PageIndex-based document reasoning and Groq-powered LLMs.
+Turns raw documents into a verified knowledge graph and a draft brief with a 6-stage agent pipeline.
 
-- Document-based question answering
-- PageIndex-powered retrieval
-- Dual modes: RAG and Chat API
+- Entity extraction, anomaly detection, fact-checking and narrative agents (LangChain + Groq)
+- Live graph streaming and per-stage progress over FastAPI SSE and React
+- RAG chat that streams answers token by token
 
-<a href="https://github.com/princejha-dev/vectorless-bot/stargazers">
-  <img src="https://img.shields.io/github/stars/princejha-dev/vectorless-bot?style=flat-square&label=Stars&labelColor=1b2733&color=667eea" alt="Stars" />
-</a>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+[Live Demo](https://nexora-ai-theta-snowy.vercel.app/) · [Source](https://github.com/princejha-dev/Nexora-v1)
+
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square" alt="LangChain" />
 <img src="https://img.shields.io/badge/Groq-F55036?style=flat-square" alt="Groq" />
+<img src="https://img.shields.io/badge/pgvector-336791?style=flat-square&logo=postgresql&logoColor=white" alt="pgvector" />
 
 </td>
 </tr>
 </table>
+
+## 💼 Experience
+
+**AI Agent Development Intern, Quantae Technology** *(Aug 2026 – Oct 2026)*
+Built Eviden Q-Pilot, a pharmaceutical knowledge copilot (internal product, no public link): hybrid retrieval (dense + BM25) with CrossEncoder re-ranking, cited answers, web-search fallback, human-in-the-loop escalation to Medical Affairs, and eval workflows to find and fix failures.
+
+**Junior Software Developer Trainee, edQuest** *(Mar 2026 – May 2026)*
+Owned the backend and AI layer of a review intelligence platform: FastAPI services and an NLP sentiment pipeline with real-time alerts.
 
 <details>
 <summary><strong>🧰 Technology Stack</strong></summary>
@@ -83,39 +95,39 @@ An AI-powered Telegram bot that answers academic regulation queries using PageIn
 <td><b>Languages</b></td>
 <td>
 
-`Python` · `JavaScript` · `SQL` · `HTML` · `CSS`
+`Python` · `SQL` · `JavaScript`
 
 </td>
 </tr>
 <tr>
-<td><b>Machine Learning</b></td>
+<td><b>Agents & LLMs</b></td>
 <td>
 
-`Scikit-learn` · `Pandas` · `NumPy` · `TensorFlow` · `PyTorch`
+`LangGraph` · `LangChain` · `MCP` · `Tool Calling` · `Human-in-the-Loop` · `Prompt Engineering` · `LangSmith`
 
 </td>
 </tr>
 <tr>
-<td><b>Generative AI</b></td>
+<td><b>Retrieval & Evals</b></td>
 <td>
 
-`LLMs` · `RAG` · `LangChain` · `LangGraph` · `Prompt Engineering` · `AI Agents` · `PageIndex`
+`Hybrid Search` · `BM25` · `CrossEncoder Reranking` · `Embeddings` · `pgvector` · `FAISS` · `LLM-as-Judge`
 
 </td>
 </tr>
 <tr>
-<td><b>Backend & APIs</b></td>
+<td><b>Voice AI & ML</b></td>
 <td>
 
-`FastAPI` · `Flask` · `REST APIs` · `React`
+`LiveKit` · `STT / TTS` · `PyTorch` · `Hugging Face` · `Scikit-learn` · `Pandas` · `NumPy`
 
 </td>
 </tr>
 <tr>
-<td><b>Databases & Tools</b></td>
+<td><b>Backend & Data</b></td>
 <td>
 
-`FAISS` · `ChromaDB` · `MySQL` · `PostgreSQL` · `Git` · `GitHub` · `Docker`
+`FastAPI` · `Flask` · `REST` · `SSE` · `WebSockets` · `PostgreSQL` · `Supabase` · `Redis` · `Docker` · `React` · `Next.js`
 
 </td>
 </tr>
